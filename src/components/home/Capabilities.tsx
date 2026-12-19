@@ -3,7 +3,6 @@ import SectionLabel from '../SectionLabel';
 import AmbientScene from '../AmbientScene';
 import FadeUp from '../motion/FadeUp';
 import TiltCard from '../motion/TiltCard';
-import SectionCta from './SectionCta';
 import {
   Compass,
   Palette,
@@ -66,7 +65,7 @@ const accents = [
   },
 ];
 
-export default function Capabilities({ onContactClick }: CapabilitiesProps) {
+export default function Capabilities(_props: CapabilitiesProps) {
   return (
     <section id="capabilities" className="py-24 sm:py-28 bg-bg border-t border-line relative overflow-hidden">
       <AmbientScene variant="mixed" intensity="low" showGrain={false} />
@@ -84,7 +83,7 @@ export default function Capabilities({ onContactClick }: CapabilitiesProps) {
         </FadeUp>
 
         <div
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"
           style={{ perspective: 1200 }}
         >
           {CAPABILITIES.map((item, index) => {
@@ -141,9 +140,6 @@ export default function Capabilities({ onContactClick }: CapabilitiesProps) {
           })}
         </div>
 
-        <FadeUp className="mt-12 sm:mt-14 flex justify-center">
-          <SectionCta onClick={onContactClick} />
-        </FadeUp>
       </div>
     </section>
   );

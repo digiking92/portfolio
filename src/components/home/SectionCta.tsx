@@ -19,7 +19,7 @@ export default function SectionCta({
   className = '',
 }: SectionCtaProps) {
   const resolvedLabel =
-    label ?? (intent === 'message' ? 'Contact us' : 'Book a Strategy Call');
+    label ?? 'Start with a diagnosis';
 
   const handleClick = () => onClick(intent);
 

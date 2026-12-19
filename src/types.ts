@@ -54,12 +54,6 @@ export interface Reason {
   description: string;
 }
 
-export interface Testimonial {
-  quote: string;
-  author: string;
-  role: string;
-}
-
 export interface FAQItem {
   id: string;
   question: string;
@@ -71,14 +65,6 @@ export interface ServicePillar {
   title: string;
   description: string;
   items: string[];
-}
-
-export interface Stat {
-  value?: number;
-  label: string;
-  suffix?: string;
-  /** Non-numeric trust bar display (e.g. "Global") */
-  display?: string;
 }
 
 export interface ValueItem {

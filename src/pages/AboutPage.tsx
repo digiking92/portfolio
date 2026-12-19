@@ -11,7 +11,6 @@ import IconWell from '../components/visual/IconWell';
 import AboutStoryVisual from '../components/about/AboutStoryVisual';
 import GrowthSystemDiagram from '../components/about/GrowthSystemDiagram';
 import ValueColorPanel, { type ValueTone } from '../components/about/ValueColorPanel';
-import AboutTestimonialSlider from '../components/about/AboutTestimonialSlider';
 
 interface AboutPageProps {
   onContactClick: (intent?: 'book' | 'message') => void;
@@ -321,36 +320,18 @@ export default function AboutPage({ onContactClick }: AboutPageProps) {
         </div>
       </section>
 
-      {/* Impact + auto slider */}
-      <section className="bg-brand-navy py-20 sm:py-28">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-            <FadeUp className="lg:col-span-5 space-y-8">
-              <SectionLabel>{ABOUT.proofEyebrow}</SectionLabel>
-              <h2 className="text-3xl sm:text-4xl font-display font-extrabold text-white leading-tight">
-                {ABOUT.proofHeadline}
-              </h2>
-              <div className="space-y-6">
-                {ABOUT.proofStats.map((stat) => (
-                  <div
-                    key={stat.label}
-                    className="flex items-baseline justify-between gap-4 border-b border-white/10 pb-4"
-                  >
-                    <span className="text-4xl sm:text-5xl font-display font-extrabold text-white">
-                      <CountUp value={stat.value} suffix={stat.suffix} />
-                    </span>
-                    <span className="brand-label !text-[10px] text-white/40 text-right">
-                      {stat.label}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </FadeUp>
-
-            <FadeUp className="lg:col-span-7" delay={0.1}>
-              <AboutTestimonialSlider />
-            </FadeUp>
+      <section className="bg-brand-navy py-16 sm:py-20">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-7 space-y-4">
+            <SectionLabel>{ABOUT.proofEyebrow}</SectionLabel>
+            <h2 className="text-3xl sm:text-4xl font-display font-extrabold text-white leading-tight">{ABOUT.proofHeadline}</h2>
+            <p className="text-white/70 leading-relaxed max-w-2xl">Client work is labelled as client work. Internal ventures are labelled as internal ventures. If a result cannot be verified, it does not go on this site.</p>
           </div>
+          <ul className="lg:col-span-5 space-y-3 text-white/80 text-sm sm:text-base">
+            <li className="rounded-xl border border-white/12 p-4">Diagnosis before design</li>
+            <li className="rounded-xl border border-white/12 p-4">One buyer path, end to end</li>
+            <li className="rounded-xl border border-white/12 p-4">Scope and timeline before commitment</li>
+          </ul>
         </div>
       </section>
 

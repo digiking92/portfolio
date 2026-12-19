@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Linkedin, Instagram, Mail } from 'lucide-react';
+import { ArrowRight, Mail } from 'lucide-react';
 import { BRAND, SERVICE_PILLARS } from '../data/ctopData';
 
 interface FooterProps {
@@ -13,11 +13,7 @@ const NAV_LINKS = [
   { to: '/contact', label: 'Contact' },
 ];
 
-const SOCIAL = [
-  { href: 'https://linkedin.com', label: 'LinkedIn', Icon: Linkedin },
-  { href: 'https://instagram.com', label: 'Instagram', Icon: Instagram },
-  { href: `mailto:${BRAND.email}`, label: 'Email', Icon: Mail },
-];
+const SOCIAL = [{ href: `mailto:${BRAND.email}`, label: 'Email', Icon: Mail }];
 
 export default function Footer({ onContactClick }: FooterProps) {
   const currentYear = new Date().getFullYear();
@@ -60,7 +56,7 @@ export default function Footer({ onContactClick }: FooterProps) {
                 onClick={onContactClick}
                 className="group inline-flex items-center gap-2 mt-1 px-5 py-3 bg-brand-yellow hover:bg-brand-yellow-hover text-brand-navy font-sans font-bold text-xs uppercase tracking-wider rounded-md cursor-pointer transition-colors"
               >
-                Book a Strategy Call
+                Start with a diagnosis
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
               </button>
             </div>

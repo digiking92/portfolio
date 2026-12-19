@@ -6,7 +6,6 @@ import AmbientScene from '../AmbientScene';
 import TiltCard from '../motion/TiltCard';
 import FadeUp from '../motion/FadeUp';
 import IconWell from '../visual/IconWell';
-import SectionCta from './SectionCta';
 
 const ICONS = [Target, Cpu, MessageSquare, Handshake, ChartNoAxesCombined];
 const TONES = ['green', 'yellow', 'orange', 'purple', 'green'] as const;
@@ -16,7 +15,7 @@ interface WhyCtopProps {
 }
 
 /** Bento-style reasons grid */
-export default function WhyCtop({ onContactClick }: WhyCtopProps) {
+export default function WhyCtop(_props: WhyCtopProps) {
   return (
     <section id="why" className="py-24 sm:py-28 bg-bg border-t border-line relative overflow-hidden">
       <AmbientScene variant="yellow" intensity="low" showGrain={false} />
@@ -41,9 +40,7 @@ export default function WhyCtop({ onContactClick }: WhyCtopProps) {
             const featured = index === 0;
             const span = featured
               ? 'lg:col-span-3 sm:col-span-2'
-              : index === 1
-                ? 'lg:col-span-3'
-                : 'lg:col-span-2';
+              : 'lg:col-span-3';
 
             return (
               <div key={reason.id} className={span}>
@@ -85,9 +82,6 @@ export default function WhyCtop({ onContactClick }: WhyCtopProps) {
           })}
         </div>
 
-        <FadeUp className="mt-12 sm:mt-14 flex justify-center">
-          <SectionCta onClick={onContactClick} />
-        </FadeUp>
       </div>
     </section>
   );

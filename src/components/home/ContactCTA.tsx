@@ -35,21 +35,13 @@ export default function ContactCTA({ onContactClick }: ContactCTAProps) {
               </p>
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
                 <MagneticButton
-                  onClick={() => onContactClick('book')}
+                  onClick={() => onContactClick('message')}
                   strength={0.4}
                   className="group inline-flex items-center gap-3 px-10 py-4 bg-brand-yellow hover:bg-brand-yellow-hover text-brand-navy font-sans font-bold text-sm uppercase tracking-widest rounded-md shadow-lg shadow-brand-yellow/25 cursor-pointer"
                 >
-                  Book a Strategy Call
+                  {CTA.button}
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </MagneticButton>
-                <button
-                  type="button"
-                  onClick={() => onContactClick('message')}
-                  className="group inline-flex items-center gap-2 px-8 py-4 border border-white/25 bg-white/5 text-white font-sans font-bold text-sm uppercase tracking-widest rounded-md hover:border-brand-green/50 hover:bg-brand-green/10 transition-colors cursor-pointer"
-                >
-                  Contact us
-                  <ArrowRight className="w-4 h-4 text-brand-green group-hover:translate-x-1 transition-transform" />
-                </button>
               </div>
             </div>
           </div>

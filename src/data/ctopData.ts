@@ -3,211 +3,91 @@ import {
   ProcessStep,
   CaseStudy,
   Reason,
-  Testimonial,
   FAQItem,
   ServicePillar,
-  Stat,
   ValueItem,
 } from '../types';
 
 export const BRAND = {
   name: 'Ctop Digital',
   fullName: 'Ctop Digital Solution',
-  tagline: 'Digital Growth & Transformation Partner',
+  tagline: 'Sales. Funnels. Growth systems.',
   positioning:
-    'Helping ambitious businesses grow through strategy, technology and digital transformation.',
-  mantra: "We don't sell websites. We build digital growth systems.",
+    'We help African entrepreneurs, SMEs and builders turn attention into customers with offers, funnels and AI powered systems built for how the market actually buys.',
+  mantra: "We don't sell websites. We build the road from attention to revenue.",
   email: 'hello@ctopdigital.com',
-  phone: '+234 800 000 0000',
-  location: 'Lagos, Nigeria · Global',
-  /** Replace with your real Calendly event URL */
-  calendlyUrl: 'https://calendly.com/ctopdigital/strategy-call',
+  location: 'Nigeria · Serving clients globally',
 };
 
 export const HERO = {
-  eyebrow: 'Digital Growth & Transformation Company',
-  headline: 'Build a Business That Grows by Design.',
+  eyebrow: 'Ctop Digital. Sales. Funnels. Growth systems.',
+  headline: 'Attention is not income.',
+  headlineAccent: 'We build the system that turns one into the other.',
   description:
-    'Strategy, branding, websites, AI and performance marketing, connected into one growth system that helps ambitious businesses scale with confidence.',
-  primaryCta: 'Book a Strategy Call',
-  secondaryCta: 'Explore Our Work',
-  trustLine: 'Trusted by startups, SMEs and growing organizations.',
+    'For African entrepreneurs, SMEs and builders who have an audience, a product or enquiries, but no clear road from interest to payment. Funnel strategy decides the buyer path. Design builds trust. We ship the system fast.',
+  primaryCta: 'Start with a diagnosis',
+  secondaryCta: 'See selected work',
+  trustLine: 'One buyer path. One clear offer. One road to payment.',
 };
 
-export const HERO_SLIDES = [
-  {
-    id: 'growth',
-    indexLabel: '01',
-    rail: 'Growth',
-    headline: 'Build a Business That Grows by Design.',
-    headlineLines: ['Build a Business That', 'Grows by Design.'],
-    description:
-      'Strategy, branding, websites, AI and performance marketing, connected into one growth system that helps ambitious businesses scale with confidence.',
-    primaryCta: 'Book a Strategy Call',
-    secondaryCta: 'Explore Work',
-    secondaryTo: '/work',
-    visual: 'growth' as const,
-  },
-  {
-    id: 'systems',
-    indexLabel: '02',
-    rail: 'Systems',
-    headline: "Growth Isn't an Accident. It's Engineered.",
-    headlineLines: ["Growth Isn't an Accident.", "It's Engineered."],
-    description:
-      'We build digital systems that turn visibility into revenue and customers into loyal advocates.',
-    primaryCta: 'Book a Strategy Call',
-    secondaryCta: 'Our Services',
-    secondaryTo: '/services',
-    visual: 'systems' as const,
-  },
-  {
-    id: 'performance',
-    indexLabel: '03',
-    rail: 'Performance',
-    headline: 'Your Next Stage of Growth Starts Here.',
-    headlineLines: ['Your Next Stage of Growth', 'Starts Here.'],
-    description:
-      'From strategy to execution, we help businesses build the digital foundations required for sustainable growth.',
-    primaryCta: 'Book a Strategy Call',
-    secondaryCta: 'See Results',
-    secondaryTo: '/work',
-    visual: 'performance' as const,
-  },
-  {
-    id: 'ai',
-    indexLabel: '04',
-    rail: 'AI Ops',
-    headline: "Build What's Next. We'll Engineer the Growth.",
-    headlineLines: ["Build What's Next.", "We'll Engineer the Growth."],
-    description:
-      'Intelligent workflows and smarter journeys layered into your stack, so your team compounds results, not tasks.',
-    primaryCta: 'Book a Strategy Call',
-    secondaryCta: 'How We Work',
-    secondaryTo: '/about',
-    visual: 'ai' as const,
-  },
-];
 
-export type HeroSlideVisual = (typeof HERO_SLIDES)[number]['visual'];
-
-
-export const TRUST_SECTION = {
-  eyebrow: 'Who we work with',
-  headline: 'Trusted by ambitious teams across stages and industries.',
-};
-
-export const TRUST_AUDIENCES = [
-  { id: 'startups', label: 'Startups' },
-  { id: 'smes', label: 'SMEs' },
-  { id: 'corporate', label: 'Corporate Organisations' },
-  { id: 'agencies', label: 'Agencies' },
-  { id: 'freelancers', label: 'Freelancers' },
-];
-
-export const TRUST_INDUSTRIES = [
-  'Fintech',
-  'Hospitality',
-  'B2B Services',
-  'E-commerce',
-  'Professional Services',
-  'Education',
-];
-
-/** Lightweight proof stats (optional secondary line) */
-export const TRUST_BAR: Stat[] = [
-  { value: 10, suffix: '+', label: 'Years Experience' },
-  { value: 100, suffix: '+', label: 'Projects Delivered' },
-];
 
 export const PROBLEM = {
-  eyebrow: 'The Reality',
-  headline: "Most Businesses Don't Need Another Website.",
-  subhead: 'They need a better way to grow.',
+  eyebrow: 'Where revenue leaks',
+  headline: 'Most businesses do not have a traffic problem.',
+  subhead: 'They have a leakage problem.',
   intro:
-    'Too many organizations invest in websites, advertising, branding, and marketing without a clear strategy.',
-  resultLabel: 'The result?',
+    'Attention arrives, then the buyer has to guess. The offer is unclear, the next step is buried, payment takes too many messages, and follow up depends on memory.',
+  resultLabel: 'The leaks we look for first:',
   points: [
-    'Beautiful websites that generate few leads.',
-    'Marketing campaigns with no measurable return.',
-    'Brands that fail to stand out.',
-    'Disconnected systems that waste time and money.',
+    'An audience with no clear offer to buy.',
+    'An offer with no direct road to payment.',
+    'Enquiries that expire inside chat threads.',
+    'Tools bought before the process exists.',
   ],
-  bridgeLead: "The problem isn't digital investment.",
-  bridgeHighlight: 'disconnected',
+  bridgeLead: 'The problem is rarely effort.',
+  bridgeHighlight: 'It is a disconnected buyer path.',
 };
 
 export const SOLUTION = {
-  eyebrow: 'The Solution',
-  headline: 'Stop Building Projects. Start Building Growth Systems.',
-  headlineLines: ['Stop Building Projects.', 'Start Building Growth Systems.'],
+  eyebrow: 'The mechanism',
+  headline: 'One connected path from attention to revenue.',
+  headlineLines: ['One connected path', 'from attention to revenue.'],
   manifesto: [
-    'We design digital systems that work together, not as separate projects competing for attention and budget. Website, brand, funnel, marketing, automation, and analytics become one connected ecosystem, built to turn attention into measurable growth.',
+    'We connect the offer, page, payment path, follow up and measurement into one system. Every step answers the buyer\'s next question and moves them one decision closer.',
   ],
-  mantraLead: "We don't sell websites.",
-  mantraAccent: 'We build connected digital growth systems.',
+  mantraLead: 'Funnel strategy decides the buyer path.',
+  mantraAccent: 'Design builds trust. Systems ship it fast.',
 };
 
 export const CAPABILITIES_SECTION = {
-  eyebrow: 'What We Do',
-  headline: 'How We Help Businesses Grow',
+  eyebrow: 'What we build',
+  headline: 'Three builds. One revenue system.',
   description:
-    'Every capability is part of one system, designed to turn attention into measurable growth.',
+    'No menu of disconnected services. We build the parts your buyer path is missing, in the order that removes the biggest leak first.',
 };
 
 export const CAPABILITIES: Capability[] = [
   {
-    id: 'strategy',
-    title: 'Strategy',
-    description: 'Digital strategy that aligns technology with business goals.',
-    iconName: 'Compass',
-  },
-  {
-    id: 'brand',
-    title: 'Brand',
-    description: 'Build a brand people remember and trust.',
-    iconName: 'Palette',
-  },
-  {
-    id: 'websites',
-    title: 'Websites',
-    description: 'High-performing websites designed for conversion, speed, and user experience.',
-    iconName: 'Layout',
-  },
-  {
-    id: 'funnels',
-    title: 'Sales Funnels',
+    id: 'funnel-strategy',
+    title: 'Funnel strategy',
     description:
-      'Guide prospects from first click to loyal customer with intentional customer journeys.',
+      'We clarify the offer, the buyer, the promise and the sequence of decisions that leads to payment. Outcome: a buyer who knows what to do next.',
     iconName: 'Filter',
   },
   {
-    id: 'ads',
-    title: 'Performance Marketing',
+    id: 'design-trust',
+    title: 'Design that builds trust',
     description:
-      'Reach the right audience through data-driven advertising across Google, Meta, LinkedIn, and more.',
-    iconName: 'Megaphone',
+      'Pages and brand presentation that make the offer easy to understand, believe and act on, especially on a phone. Outcome: fewer doubts before the click.',
+    iconName: 'Palette',
   },
   {
-    id: 'email',
-    title: 'Email Marketing & Automation',
+    id: 'systems-fast',
+    title: 'Systems shipped fast',
     description:
-      'Turn leads into customers, and customers into loyal advocates, with automated email journeys and CRM workflows.',
-    iconName: 'Mail',
-  },
-  {
-    id: 'ai',
-    title: 'AI & Automation',
-    description:
-      'Save time, improve efficiency, and streamline operations with intelligent automation and AI-powered solutions.',
+      'Websites, order pages, automation and AI assisted workflows built and connected without bloated timelines. Outcome: a live path you can sell through and improve.',
     iconName: 'Bot',
-  },
-  {
-    id: 'analytics',
-    title: 'Analytics & Optimization',
-    description:
-      'Measure what matters, uncover opportunities, and continuously improve performance through actionable insights.',
-    iconName: 'BarChart3',
   },
 ];
 
@@ -223,7 +103,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
     id: 'diagnose',
     title: 'Diagnose',
     description:
-      'We clarify goals and run a SiteScopeAI audit covering stack, security surface, and speed, so we never guess what to fix.',
+      'We map your offer, traffic, enquiries, payment path and follow up to find where buyers drop off.',
   },
   {
     id: 'strategize',
@@ -247,30 +127,29 @@ export const PROCESS_STEPS: ProcessStep[] = [
   },
 ];
 
-/** Homepage strip + Process callout, SiteScopeAI as internal diagnostic engine */
-export const SITESCOPE = {
-  eyebrow: 'Website Intelligence',
+export const DIAGNOSIS = {
+  eyebrow: 'Start here',
   headline: 'Before we build, we diagnose.',
-  body: 'We use SiteScopeAI, our in-house website intelligence system, to fingerprint your tech stack, map security risks, and score performance. You get a clear report and a prioritized fix list, not a jargon dump.',
+  body: 'Send us what you sell, where buyers come from and where enquiries currently land. We will identify the first leak to fix before recommending a build.',
   points: [
-    'What your site is built with',
-    'Passive security surface (headers, SSL, exposures)',
-    'Speed signals that affect conversion',
-    'Plain-English fixes your team can act on',
+    'What you sell and who it is for',
+    'Where attention and enquiries come from',
+    'How payment and follow up happen today',
+    'The first fix, in plain language',
   ],
-  note: 'Passive, permission-based, and non-destructive. We analyze the public surface. We don’t attack your systems.',
-  cta: 'Request an audit',
-  processTitle: 'Powered by SiteScopeAI',
+  note: 'No invented results. No pressure to buy a bigger system than the problem requires.',
+  cta: 'Request a diagnosis',
+  processTitle: 'Diagnosis before design',
   processBody:
-    'Every kickoff includes a SiteScopeAI report so strategy starts from evidence: stack, security posture, and performance, explained in plain English.',
+    'Every engagement starts by tracing the buyer path from first click to payment and follow up, so the build fixes a named leak instead of adding decoration.',
 };
 
 export const CASE_STUDIES_SECTION = {
   eyebrow: 'Selected Engagements',
-  headlineLines: ['Real Businesses.', 'Meaningful Transformation.'],
+  headlineLines: ['Selected work.', 'Systems, not decoration.'],
   description:
-    'Every engagement begins with understanding the business, not simply delivering another website. We partner with organizations to solve real growth challenges through strategy, technology, and digital systems.',
-  cta: 'View All Engagements',
+    'A selection of client platforms and internal ventures. Each story shows the problem, what was built and the role it plays. Results are only stated where they can be verified.',
+  cta: 'View selected work',
 };
 
 export const CASE_STUDIES: CaseStudy[] = [
@@ -295,7 +174,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Performance Optimization',
     ],
     impact:
-      'A live digital school platform that positions Bridge Africa Academia for global enrollment while celebrating African heritage and academic excellence.',
+      'A digital school platform designed to make curriculum, heritage and the enrollment next step clear to families.',
     url: 'https://thebridgeafricaacademia.com/',
     accentColor: 'brand-green',
   },
@@ -320,7 +199,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Dashboard Design',
     ],
     impact:
-      'A faster, more accurate workflow that helps solar professionals deliver reliable system designs with greater confidence.',
+      'A structured workflow for load, battery and inverter decisions, built to reduce manual calculation steps.',
     url: 'https://voltsolar.learnwithchris.app',
     accentColor: 'brand-yellow',
   },
@@ -344,7 +223,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Performance Optimization',
     ],
     impact:
-      'A modern digital platform positioned to support marketing, lead generation, and long-term business growth.',
+      'A clearer digital platform designed to explain the offer and give prospects a direct enquiry path.',
     accentColor: 'brand-orange',
   },
   {
@@ -368,7 +247,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Lead Generation',
     ],
     impact:
-      "A professional digital presence aligned with the firm's engineering capabilities and future growth ambitions.",
+      'A professional digital presence that explains technical capability in language buyers can act on.',
     url: 'https://www.devsosesinternational.com/',
     accentColor: 'brand-green',
   },
@@ -393,7 +272,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Email Automation',
     ],
     impact:
-      'A living internal platform we use to teach, grow an audience, and prove the same growth-system approach we bring to client engagements.',
+      'An internal learning platform used to teach, publish offers and test the same buyer path principles we build for clients.',
     url: 'https://learnwithchris.app',
     accentColor: 'brand-purple',
   },
@@ -417,7 +296,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Internal Ops Tooling',
     ],
     impact:
-      'Faster, cleaner social proof we can deploy across client work and our own growth systems.',
+      'An internal tool for collecting and formatting client feedback for use where permission has been given.',
     accentColor: 'brand-yellow',
   },
   {
@@ -440,178 +319,120 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Internal Reporting',
     ],
     impact:
-      'Clearer campaign attribution, cleaner tracking links, and faster reporting for internal ops and client performance work.',
+      'An internal workspace for tracking links and campaign attribution in one place.',
     accentColor: 'brand-orange',
   },
 ];
 
 export const WHY_SECTION = {
   eyebrow: 'Why Ctop',
-  headline: 'Why Businesses Choose Ctop Digital',
-  description: 'A growth partner built around your outcomes, not our deliverables.',
+  headline: 'Why Ctop, in plain terms',
+  description: 'A small, direct build partner for businesses that need a clearer road to revenue.',
 };
 
 export const WHY_CTOP: Reason[] = [
   {
-    id: 'business-first',
-    title: 'Business-first thinking',
-    description: 'We start with your goals, not a menu of services.',
+    id: 'buyer-path',
+    title: 'Buyer path first',
+    description: 'We start with how a stranger becomes a customer, not with colours, pages or tools.',
   },
   {
-    id: 'purpose',
-    title: 'Technology with purpose',
-    description: 'Every tool and build exists to move growth forward.',
+    id: 'market-fit',
+    title: 'Built for this market',
+    description: 'Mobile first, payment aware and honest about trust, data cost and how buyers actually decide.',
   },
   {
-    id: 'transparent',
-    title: 'Transparent communication',
-    description: 'Clear updates, honest timelines, and no black boxes.',
+    id: 'one-system',
+    title: 'One connected system',
+    description: 'Offer, design, build, follow up and measurement are planned together, so nothing leaks between handoffs.',
   },
   {
-    id: 'partnership',
-    title: 'Long-term partnership',
-    description: 'We stay invested after launch, because growth is continuous.',
-  },
-  {
-    id: 'execution',
-    title: 'Growth-focused execution',
-    description: 'Strategy and craft, measured by business results.',
-  },
-  {
-    id: 'standards',
-    title: 'Global design standards',
-    description: 'World-class quality with clarity, restraint, and precision.',
-  },
-];
-
-export const TESTIMONIALS_SECTION = {
-  eyebrow: 'Testimonials',
-  headline: "Don't just take our word for it.",
-};
-
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    quote:
-      'Ctop didn’t just redesign our website. They rebuilt how we think about digital growth. The clarity, strategy, and execution changed our trajectory.',
-    author: 'Amara Okonkwo',
-    role: 'CEO, Northline Ventures',
-  },
-  {
-    quote:
-      'What stood out was the business-first approach. Every recommendation was tied to outcomes, not trends. That made them a true partner.',
-    author: 'Daniel Mensah',
-    role: 'Founder, Atlas Commerce',
-  },
-  {
-    quote:
-      'They connected our brand, website, and marketing into one system. For the first time, every channel felt intentional and measurable.',
-    author: 'Chioma Adeyemi',
-    role: 'Marketing Lead, Bridge Africa Academia',
+    id: 'honest-proof',
+    title: 'Honest proof',
+    description: 'We label client work and internal ventures clearly, and we do not publish numbers we cannot stand behind.',
   },
 ];
 
 export const FAQ_SECTION = {
   eyebrow: 'FAQ',
-  headline: 'Questions businesses ask before working with us.',
+  headline: 'Questions buyers ask before they commit.',
 };
 
 export const FAQS: FAQItem[] = [
   {
+    id: 'start',
+    question: 'Where do we start?',
+    answer:
+      'With a diagnosis. Tell us what you sell, where buyers come from and how enquiries and payment work today. We name the first leak and the smallest useful build to fix it.',
+  },
+  {
+    id: 'website',
+    question: 'Do I need a new website?',
+    answer:
+      'Not always. Sometimes the fix is a clearer offer, one order page, a payment link or a follow up sequence. We recommend the build the buyer path needs, not the biggest build we can sell.',
+  },
+  {
     id: 'timeline',
-    question: 'How long does a project take?',
+    question: 'How long does a build take?',
     answer:
-      'It depends on scope. A focused website engagement may take a few weeks; a full growth system (strategy, brand, build, and launch) often runs longer. We define timelines clearly after discovery.',
-  },
-  {
-    id: 'international',
-    question: 'Do you work internationally?',
-    answer:
-      'Yes. We partner with organizations across industries and geographies, bringing global best practices to every engagement.',
-  },
-  {
-    id: 'redesign',
-    question: 'Can you redesign our existing website?',
-    answer:
-      'Absolutely. Many clients come to us with a site that looks fine but doesn’t convert. We rebuild with strategy, conversion, and growth systems in mind.',
+      'It depends on scope and how ready your offer, content and payment details are. After diagnosis we give a defined scope and timeline before work starts.',
   },
   {
     id: 'ads',
-    question: 'Do you manage advertising campaigns?',
+    question: 'Should I run ads first?',
     answer:
-      'Yes. We plan and run data-driven campaigns across Google, Meta, LinkedIn, and more, always tied to your funnel and business goals.',
+      'Usually no. Ads send more people into the same leak. Fix the offer and the road to payment first, then paid traffic has somewhere profitable to land.',
   },
   {
     id: 'after-launch',
-    question: 'Can you help after launch?',
+    question: 'What happens after launch?',
     answer:
-      'Yes. Launch is the starting line. We offer ongoing optimization, analytics, automation, and growth support so performance keeps improving.',
+      'We can help you measure where buyers drop off, improve the page and follow up, and add automation only where the process is already clear.',
   },
 ];
 
 export const SERVICES_PAGE = {
   eyebrow: 'Services',
-  headlineLines: ['Four pillars.', 'One growth system.'],
-  lead: 'We organize our work into Strategy, Build, Grow, and Scale, so every capability serves a clear business purpose.',
-  ctaHeadline: 'Not sure where to start?',
+  headlineLines: ['One buyer path.', 'Built in the right order.'],
+  lead: 'Strategy decides the path. Design earns trust. The build ships it. Follow up and measurement keep revenue from leaking after the click.',
+  ctaHeadline: 'Not sure where your path leaks?',
   ctaBody:
-    "We'll help you define the right combination of strategy, build, growth, and scale for your stage.",
-  cta: "Let's Talk",
+    'Start with a diagnosis. We will name the first leak and the smallest useful next build.',
+  cta: 'Start with a diagnosis',
 };
 
 export const SERVICE_PILLARS: ServicePillar[] = [
   {
-    id: 'strategy',
-    title: 'Strategy',
-    description: 'Clarity before execution. Roadmaps that make growth intentional.',
-    items: [
-      'Digital Strategy',
-      'Growth Consulting',
-      'Business Consulting',
-      'Brand Strategy',
-      'Market Positioning',
-    ],
+    id: 'diagnose',
+    title: '1. Diagnose the leak',
+    description: 'We trace attention, offer, enquiry, payment and follow up to find where buyers drop off.',
+    items: ['Buyer path audit', 'Offer clarity', 'Payment path review', 'Follow up review'],
+  },
+  {
+    id: 'funnel',
+    title: '2. Design the funnel',
+    description: 'Funnel strategy decides the sequence. Design makes each step clear, credible and easy on a phone.',
+    items: ['Sales funnel strategy', 'Landing and order pages', 'Brand presentation', 'Copy structure'],
   },
   {
     id: 'build',
-    title: 'Build',
-    description: 'Crafted digital experiences and products that earn trust and convert.',
-    items: ['Brand Identity', 'Web Design', 'Web Applications', 'UI/UX', 'eCommerce'],
+    title: '3. Build the system',
+    description: 'We ship the website, order flow, automation and AI assisted workflows the process actually needs.',
+    items: ['Websites', 'Web applications', 'WhatsApp and email follow up', 'AI workflows', 'Hosting and care'],
   },
   {
-    id: 'grow',
-    title: 'Grow',
-    description: 'Channels and systems that attract, nurture, and convert demand.',
-    items: [
-      'SEO',
-      'Content Marketing',
-      'Google Ads',
-      'Meta Ads',
-      'Email Marketing',
-      'Sales Funnels',
-      'CRO',
-      'Marketing Automation',
-    ],
-  },
-  {
-    id: 'scale',
-    title: 'Scale',
-    description: 'Intelligent systems that compound performance over time.',
-    items: [
-      'AI',
-      'Business Automation',
-      'Analytics',
-      'CRM',
-      'Performance Optimization',
-      'Digital Transformation',
-    ],
+    id: 'improve',
+    title: '4. Measure and improve',
+    description: 'After launch, we watch where buyers hesitate and improve the step that matters most.',
+    items: ['Conversion review', 'Analytics setup', 'Page improvements', 'Automation upgrades'],
   },
 ];
 
 export const ABOUT = {
   eyebrow: 'About Ctop',
-  headlineLines: ['We Help Ambitious Businesses', "Build What's Next."],
+  headlineLines: ['Attention is not income.', 'Systems turn one into the other.'],
   body: [
-    'We help ambitious businesses grow by connecting strategy, technology, and marketing into digital systems that deliver measurable results.',
+    'Ctop Digital helps African entrepreneurs, SMEs and builders connect offer, funnel, design, payment and follow up into one buyer path.',
   ],
   primaryCta: 'Start a Conversation',
   secondaryCta: 'View Our Work',
@@ -685,13 +506,9 @@ export const ABOUT = {
     "These aren't words on a wall. They're standards that shape every strategy, every recommendation, and every project we deliver.",
   featuredValues: ['clarity', 'excellence', 'innovation', 'partnership'] as const,
 
-  proofEyebrow: 'Impact',
-  proofHeadline: 'Real Partnerships. Real Impact.',
-  proofStats: [
-    { value: 20, suffix: '+', label: 'Projects Delivered' },
-    { value: 5, suffix: '+', label: 'Industries Served' },
-    { value: 100, suffix: '%', label: 'Tailored Solutions' },
-  ],
+  proofEyebrow: 'How we work',
+  proofHeadline: 'Clear process. Honest labels. No invented proof.',
+  proofStats: [],
 
   approachEyebrow: 'How We Work',
   approachHeadline: 'Every Engagement Follows the Same Proven Process.',
@@ -712,7 +529,7 @@ export const ABOUT = {
     "If you're looking for a team that combines strategy, technology, design, marketing, and execution into one connected growth system, we'd love to start the conversation.",
     "Let's build something that creates lasting business value.",
   ],
-  ctaPrimary: 'Book a Strategy Call',
+  ctaPrimary: 'Start with a diagnosis',
   ctaSecondary: 'View Our Work',
 };
 
@@ -763,17 +580,15 @@ export const VALUES: ValueItem[] = [
 
 export const CONTACT = {
   eyebrow: 'Contact',
-  headline: "Let's Build Your Next Growth System.",
-  headlineLines: ["Let's Build Your Next", 'Growth System.'],
-  lead: "Whether you're launching a startup, scaling an established business or transforming an organization, we'd love to hear about your vision.",
-  body: "Whether you're launching a startup, scaling an established business or transforming an organization, we'd love to hear about your vision. Let's explore how strategy, technology and marketing can help you move forward with confidence.",
+  headline: 'Tell us where revenue is leaking.',
+  headlineLines: ['Tell us where', 'revenue is leaking.'],
+  lead: 'Answer four questions. We will reply with the first leak we see and the smallest useful next step.',
+  body: 'Tell us what you sell, where buyers come from, how payment happens and where enquiries get stuck. That is enough to start a useful conversation.',
 };
 
 export const CTA = {
-  headline: 'Your Next Stage of Growth Starts Here.',
-  body: "Whether you're launching a new business, modernizing an established organization, or scaling your digital presence, we're ready to help you build systems that create lasting value.",
-  button: 'Book Your Discovery Call',
+  headline: 'Fix the leak before you buy more attention.',
+  body: 'Send the diagnosis form and we will name the first break in your buyer path, then recommend the smallest build that fixes it.',
+  button: 'Start with a diagnosis',
 };
 
-/** @deprecated use TRUST_BAR */
-export const STATS = TRUST_BAR;

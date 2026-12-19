@@ -6,9 +6,8 @@ import SectionLabel from '../SectionLabel';
 import AmbientScene from '../AmbientScene';
 import FadeUp from '../motion/FadeUp';
 import IconWell from '../visual/IconWell';
-import SectionCta from './SectionCta';
 
-export default function FAQ({ onContactClick }: { onContactClick: () => void }) {
+export default function FAQ(_props: { onContactClick: () => void }) {
   const [openId, setOpenId] = useState<string | null>(FAQS[0]?.id ?? null);
 
   return (
@@ -24,23 +23,6 @@ export default function FAQ({ onContactClick }: { onContactClick: () => void }) 
               {FAQ_SECTION.headline}
             </h2>
 
-            <div className="relative hidden lg:block rounded-3xl border border-line bg-surface overflow-hidden p-8 min-h-[280px]">
-              <div className="absolute inset-0 bg-diagonal" />
-              <div className="absolute -top-10 -right-8 w-40 h-40 rounded-full bg-brand-green/20 blur-3xl" />
-              <div className="absolute -bottom-12 -left-8 w-36 h-36 rounded-full bg-brand-yellow/15 blur-3xl" />
-              <div className="relative z-10 space-y-6">
-                <IconWell tone="green" size="xl">
-                  <HelpCircle className="w-7 h-7" strokeWidth={2} />
-                </IconWell>
-                <p className="font-display font-bold text-xl text-fg leading-snug">
-                  Still have questions?
-                </p>
-                <p className="text-muted font-sans text-sm leading-relaxed">
-                  We keep answers clear and practical. No jargon, no fluff.
-                </p>
-                <SectionCta onClick={onContactClick} intent="message" label="Talk to us" />
-              </div>
-            </div>
           </FadeUp>
 
           <div className="lg:col-span-8 space-y-3">
@@ -93,9 +75,6 @@ export default function FAQ({ onContactClick }: { onContactClick: () => void }) 
             })}
           </div>
 
-          <FadeUp className="lg:hidden mt-8 flex justify-center">
-            <SectionCta onClick={onContactClick} intent="message" label="Talk to us" />
-          </FadeUp>
         </div>
       </div>
     </section>

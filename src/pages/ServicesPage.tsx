@@ -1,6 +1,6 @@
 ﻿import { motion } from 'motion/react';
 import { ArrowRight, Compass, Hammer, Megaphone, Rocket } from 'lucide-react';
-import { SERVICE_PILLARS, SERVICES_PAGE, SITESCOPE } from '../data/ctopData';
+import { SERVICE_PILLARS, SERVICES_PAGE, DIAGNOSIS } from '../data/ctopData';
 import SectionLabel from '../components/SectionLabel';
 import AmbientScene from '../components/AmbientScene';
 import FadeUp from '../components/motion/FadeUp';
@@ -118,10 +118,10 @@ export default function ServicesPage({ onContactClick }: ServicesPageProps) {
             <div className="rounded-2xl border border-brand-green/25 bg-bg-elevated p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center gap-5">
               <div className="space-y-2 min-w-0 flex-1">
                 <h3 className="text-lg sm:text-xl font-display font-bold text-fg">
-                  {SITESCOPE.processTitle}
+                  {DIAGNOSIS.processTitle}
                 </h3>
                 <p className="text-fg/70 font-sans text-sm sm:text-base leading-relaxed max-w-3xl">
-                  {SITESCOPE.processBody}
+                  {DIAGNOSIS.processBody}
                 </p>
               </div>
               <button
@@ -129,7 +129,7 @@ export default function ServicesPage({ onContactClick }: ServicesPageProps) {
                 onClick={onContactClick}
                 className="shrink-0 inline-flex items-center gap-2 text-sm font-sans font-bold uppercase tracking-wider text-fg hover:text-brand-green transition-colors cursor-pointer"
               >
-                {SITESCOPE.cta}
+                {DIAGNOSIS.cta}
                 <ArrowRight className="w-4 h-4 text-brand-green" />
               </button>
             </div>

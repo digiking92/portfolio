@@ -106,7 +106,7 @@ export default function Header({ onContactClick }: HeaderProps) {
             onClick={onContactClick}
             className="px-6 py-2.5 bg-brand-yellow hover:bg-brand-yellow-hover text-brand-navy font-sans font-bold text-sm rounded-md transition-all duration-200 hover:-translate-y-0.5 shadow-md shadow-brand-yellow/10 cursor-pointer"
           >
-            Book a Strategy Call
+            Start with a diagnosis
           </button>
         </div>
 
@@ -161,7 +161,7 @@ export default function Header({ onContactClick }: HeaderProps) {
             onClick={onContactClick}
             className="w-full py-3.5 bg-brand-yellow text-brand-navy font-sans font-bold text-center rounded-xl cursor-pointer"
           >
-            Book a Strategy Call
+            Start with a diagnosis
           </button>
         </div>
       )}

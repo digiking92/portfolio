@@ -1,7 +1,6 @@
 import { useState } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
-import SmoothScroll from './components/motion/SmoothScroll';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import ContactModal, { type ContactIntent } from './components/ContactModal';
@@ -26,7 +25,6 @@ export default function App() {
   return (
     <ThemeProvider>
       <BrowserRouter>
-        <SmoothScroll>
           <div className="min-h-screen bg-bg text-fg font-sans selection:bg-brand-green/25 selection:text-fg transition-colors duration-300">
             <Header onContactClick={handleOpenContact} />
             <main>
@@ -39,6 +37,16 @@ export default function App() {
                 />
                 <Route path="/work" element={<WorkPage onContactClick={handleOpenContact} />} />
                 <Route path="/contact" element={<ContactPage />} />
+                <Route
+                  path="*"
+                  element={
+                    <section className="section-navy pt-40 pb-28 px-6 text-center">
+                      <h1 className="text-4xl sm:text-6xl font-display font-extrabold text-white">This page does not exist.</h1>
+                      <p className="mt-4 text-white/70">The buyer path should never end in a dead end. Start again from home.</p>
+                      <Link to="/" className="mt-8 inline-flex px-7 py-4 bg-brand-yellow text-brand-navy font-bold text-sm uppercase tracking-wider rounded-md">Back to home</Link>
+                    </section>
+                  }
+                />
               </Routes>
             </main>
             <Footer onContactClick={handleOpenContact} />
@@ -48,7 +56,6 @@ export default function App() {
               initialTab={contactTab}
             />
           </div>
-        </SmoothScroll>
       </BrowserRouter>
     </ThemeProvider>
   );

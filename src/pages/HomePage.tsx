@@ -1,32 +1,29 @@
 import Hero from '../components/home/Hero';
-import TrustBar from '../components/home/TrustBar';
 import Problem from '../components/home/Problem';
 import Solution from '../components/home/Solution';
-import InstantShowcase from '../components/home/InstantShowcase';
-import Process from '../components/home/Process';
+import Capabilities from '../components/home/Capabilities';
 import CaseStudiesPreview from '../components/home/CaseStudiesPreview';
-import Testimonials from '../components/home/Testimonials';
+import Process from '../components/home/Process';
+import WhyCtop from '../components/home/WhyCtop';
+import FAQ from '../components/home/FAQ';
 import ContactCTA from '../components/home/ContactCTA';
 
 interface HomePageProps {
   onContactClick: (intent?: 'book' | 'message') => void;
 }
 
-/**
- * Premium homepage rhythm — fewer scenes, distinct layouts, one end CTA.
- * Not a feature-grid brochure.
- */
+/** One buyer path: verdict, leakage, mechanism, builds, work, process, why, objections, CTA. */
 export default function HomePage({ onContactClick }: HomePageProps) {
   return (
     <>
-      <Hero onContactClick={onContactClick} />
-      <TrustBar />
+      <Hero onContactClick={() => onContactClick('message')} />
       <Problem />
-      <Solution onContactClick={onContactClick} />
-      <InstantShowcase />
+      <Solution onContactClick={() => onContactClick('message')} />
+      <Capabilities onContactClick={() => onContactClick('message')} />
       <CaseStudiesPreview />
       <Process />
-      <Testimonials />
+      <WhyCtop onContactClick={() => onContactClick('message')} />
+      <FAQ onContactClick={() => onContactClick('message')} />
       <ContactCTA onContactClick={onContactClick} />
     </>
   );
